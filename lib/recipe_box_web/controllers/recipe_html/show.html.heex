@@ -1,0 +1,21 @@
+<div class="recipe-detail container">
+  <a href="/recipes" class="back-link">&larr; Back to all recipes</a>
+
+  <h1><%= @recipe.name %></h1>
+
+  <div class="meta">
+    <strong>Prep time:</strong> ⏱ <%= @recipe.prep_time %>
+  </div>
+
+  <p class="description"><%= @recipe.description %></p>
+
+  <div class="recipe-section">
+    <h2>Ingredients</h2>
+    <pre><%= @recipe.ingredients %></pre>
+  </div>
+
+  <div class="recipe-section">
+    <h2>Instructions</h2>
+    <pre><%= @recipe.instructions %></pre>
+  </div>
+</div>

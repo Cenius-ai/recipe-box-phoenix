@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <.live_title default="Recipe Box" suffix="">
+      {assigns[:page_title]}
+    </.live_title>
+    <link phx-track-static rel="stylesheet" href={~p"/assets/css/app.css"} />
+    <link phx-track-static rel="stylesheet" href={~p"/assets/default.css"} />
+  </head>
+  <body>
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <a href="/" class={if @current_path == "/", do: "active"}>
+        <span class="nav-icon">🏠</span>
+        Home
+      </a>
+      <a href="/recipes" class={if String.starts_with?(@current_path || "", "/recipes"), do: "active"}>
+        <span class="nav-icon">📖</span>
+        Recipes
+      </a>
+    </nav>
+
+    <main>
+      {@inner_content}
+    </main>
+  </body>
+</html>

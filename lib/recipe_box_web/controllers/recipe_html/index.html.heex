@@ -1,0 +1,25 @@
+<div class="page-header">
+  <h1>All Recipes</h1>
+</div>
+
+<%= if @recipes == [] do %>
+  <div class="empty-state">
+    <p>No recipes yet. Check back soon!</p>
+  </div>
+<% else %>
+  <div class="recipe-list container">
+    <%= for recipe <- @recipes do %>
+      <a href={"/recipes/#{recipe.slug}"} class="recipe-card-link">
+        <div class="card recipe-card">
+          <div class="card-body">
+            <h3><%= recipe.name %></h3>
+            <p><%= recipe.description %></p>
+            <span class="prep-time">
+              ⏱ <%= recipe.prep_time %>
+            </span>
+          </div>
+        </div>
+      </a>
+    <% end %>
+  </div>
+<% end %>
