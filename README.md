@@ -58,7 +58,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Elixir/Phoenix application, delivered as a complete, runnable project (60 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+Elixir/Phoenix application, delivered as a complete, runnable project (47 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
