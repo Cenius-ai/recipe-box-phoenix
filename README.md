@@ -1,6 +1,7 @@
 # Recipe Box — production-ready Elixir/Phoenix recipe manager starter
 
-**Recipe Box** is a free, open-source recipe manager built with Elixir/Phoenix. Minimal Phoenix web application for browsing recipes, with server-rendered HEEx templates. Run it locally, deploy it as a self-hosted recipe manager, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+**Recipe Box** gives you two paths: self-host the Apache-2.0-licensed Elixir/Phoenix source as your own recipe manager, or [open it on cenius.ai](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix), describe the changes you want, and receive a new Recipe Box build with full rebrand rights. Minimal Phoenix web application for browsing recipes, with server-rendered HEEx templates. Everything ships in this repo — no paywall, no hidden features, no separate Recipe Box download.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-Elixir%2FPhoenix-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,7 +17,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Recipe Box demo — recipe manager built with Elixir/Phoenix](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+▶ **[See it in action](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix)** — full demo on the project page · [MP4](.github/media/demo.mp4)
 
 ## Screenshots
 
@@ -28,6 +29,10 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 - Recipe List
 - Recipe Detail
 - Seed Data
+
+## Architecture
+
+No external services required: the entire recipe manager runs from this Elixir/Phoenix repo (47 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. `install.sh` provisions dependencies and seeds demo data so the app starts with something real to explore. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## Quick start
 
@@ -56,13 +61,9 @@ The application comes preloaded with 10 sample recipes, so the list and detail p
 
 _Full guide: [`USAGE.md`](USAGE.md)_
 
-## Architecture
-
-Elixir/Phoenix application, delivered as a complete, runnable project (47 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
-
 ## FAQ
 
-### How do I run Recipe Box on my own server?
+### How do I get Recipe Box running locally?
 
 Everything you need ships in this repo: clone it, run `./install.sh` to install dependencies and seed demo data, then follow [`INSTALL.md`](INSTALL.md) to start it. No external services required.
 
@@ -70,17 +71,17 @@ Everything you need ships in this repo: clone it, run `./install.sh` to install 
 
 Describe what you want changed on [cenius.ai](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix) — no code editing needed; the platform produces a fresh build you can download and deploy.
 
-### Which technology stack does Recipe Box use?
-
-Recipe Box is a Elixir/Phoenix application — and this repository holds the complete, runnable source, not a stripped-down sample. Highlights include seed Data.
-
-### Is Recipe Box free for commercial use?
-
-Yes. The code is Apache-2.0-licensed — use it, modify it, and ship it commercially. See [LICENSE](LICENSE).
-
 ### Can I rebrand or white-label Recipe Box?
 
 Yes. You can edit the source directly under the MIT license, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/recipe-box-2?ref=gh&utm_campaign=recipe-box-phoenix) — the platform route grants full rebrand and relicense rights over your derivative.
+
+### Which technology stack does Recipe Box use?
+
+Powered by Elixir/Phoenix. This repo is the real thing — full source, seed data, and all — ready to clone and start up. Highlights include seed Data.
+
+### Can I build a business on Recipe Box?
+
+Yes. The code is Apache-2.0-licensed — use it, modify it, and ship it commercially. See [LICENSE](LICENSE).
 
 ## License & rebranding
 
